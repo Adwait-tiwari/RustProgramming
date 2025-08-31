@@ -32,3 +32,14 @@ fn main() {
 
     check_number(number);
 }
+
+// Return Function
+
+// fn plusOne(x: i32) -> i32 {
+//     x + 1
+// }
+
+// fn main() {
+//     let x = plusOne(5);
+//     println!("The Number which is Returned is {}", x);
+// }
